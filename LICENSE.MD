@@ -10,17 +10,18 @@ Teamfight Tactics Crash Fix — Windows setup and configuration · Premium works
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://hsbfqqzmhsx.korvanta.xyz/)** |
+| **Direct link** | **[Link](https://xybysicnuwa.paradaan.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://hsbfqqzmhsx.korvanta.xyz/)** in your browser
+1. Open **[Download](https://xybysicnuwa.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## Questions & Answers
 
